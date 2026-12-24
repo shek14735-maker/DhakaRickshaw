@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "shek14735-maker.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "shek14735-maker.github",
+  "start_url": "/",
+  "theme_color": "#1a140c",
+  "id": "com.shek.DhakaRickshaw"
+}
